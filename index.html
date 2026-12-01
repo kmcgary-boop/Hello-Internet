@@ -3,7 +3,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Kaitlyn McGary | Home</title>
@@ -17,24 +16,24 @@
         rel="stylesheet"
     >
 
-    <!-- CSS File -->
+    <!-- CSS and JavaScript -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- STEP 2A: JavaScript File -->
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header class="site-header">
+    <a class="skip-to-content" href="#main-content">
+        Skip to main content
+    </a>
 
+    <header class="site-header">
         <div class="header-container">
 
             <a class="logo" href="index.html">
                 Kaitlyn McGary
             </a>
 
-            <!-- STEP 2B: Hamburger Menu -->
             <button
                 class="menu-toggle"
                 type="button"
@@ -45,7 +44,6 @@
                 ☰ Menu
             </button>
 
-            <!-- Navigation -->
             <nav
                 class="site-nav"
                 id="site-nav"
@@ -54,11 +52,8 @@
                 <ul class="nav-list">
 
                     <li>
-                        <a
-                            class="active"
-                            href="index.html"
-                            aria-current="page"
-                        >
+                        <a class="active" href="index.html"
+                           aria-current="page">
                             Home
                         </a>
                     </li>
@@ -75,32 +70,32 @@
                         </a>
                     </li>
 
+                    <!-- NEW CAPSTONE LINK -->
+                    <li>
+                        <a href="capstone/index.html">
+                            Capstone Project
+                        </a>
+                    </li>
+
                 </ul>
             </nav>
 
         </div>
-
     </header>
 
-
-    <main>
+    <main id="main-content">
 
         <!-- HERO -->
         <section id="hero">
-
             <div class="hero-content">
 
                 <p class="eyebrow">
                     Welcome to my portfolio
                 </p>
 
-                <h1>
-                    Kaitlyn McGary
-                </h1>
+                <h1>Kaitlyn McGary</h1>
 
-                <h2>
-                    Student • Creator • Future Educator
-                </h2>
+                <h2>Student • Creator • Future Educator</h2>
 
                 <p>
                     Welcome to my little corner of the internet.
@@ -114,38 +109,27 @@
                 </a>
 
             </div>
-
         </section>
-
 
         <!-- INTRODUCTION -->
         <section class="section">
-
             <div class="section-container">
 
                 <div class="section-heading">
+                    <p class="eyebrow">A Little About Me</p>
 
-                    <p class="eyebrow">
-                        A Little About Me
-                    </p>
-
-                    <h2>
-                        Creating One Project at a Time
-                    </h2>
-
+                    <h2>Creating One Project at a Time</h2>
                 </div>
 
                 <div class="princess-card">
 
-                    <h3>
-                        Hello!
-                    </h3>
+                    <h3>Hello!</h3>
 
                     <p>
                         I am learning how to design and build websites
-                        using HTML and CSS. This portfolio will grow
-                        throughout my classes as I complete new projects
-                        and develop new technology skills.
+                        using HTML, CSS, and JavaScript. This portfolio
+                        will grow throughout my classes as I complete
+                        new projects and develop new technology skills.
                     </p>
 
                     <a class="text-link" href="about.html">
@@ -155,53 +139,43 @@
                 </div>
 
             </div>
-
         </section>
-
 
         <!-- FEATURED PROJECT -->
         <section class="section pink-section">
-
             <div class="section-container">
 
                 <div class="section-heading">
 
-                    <p class="eyebrow">
-                        Featured Work
-                    </p>
+                    <p class="eyebrow">Featured Work</p>
 
-                    <h2>
-                        My First Project
-                    </h2>
+                    <h2>My Capstone Project</h2>
 
                 </div>
 
                 <article id="featured-project" class="project-card">
 
-                    <div class="project-number">
-                        01
-                    </div>
+                    <div class="project-number">01</div>
 
                     <div class="project-content">
 
-                        <h3>
-                            Class Website
-                        </h3>
+                        <h3>The Seven Realms: Beyond the Iron Throne</h3>
 
                         <p>
-                            My first website project created for class.
-                            This project helped me practice HTML structure,
-                            headings, links, images, and other basic web
-                            development skills.
+                            A Game of Thrones-inspired website that
+                            explores the Great Houses of Westeros,
+                            their histories, traditions, and ancestral
+                            homes.
                         </p>
 
-                        <a
-                            class="button"
-                            href="https://kmcgary-boop.github.io/class-website/"
-                            target="_blank"
-                            rel="noopener"
-                        >
-                            Visit Project
+                        <p>
+                            This project demonstrates responsive
+                            design, accessible HTML, CSS styling,
+                            and interactive JavaScript filtering.
+                        </p>
+
+                        <a class="button" href="capstone/index.html">
+                            Explore The Seven Realms
                         </a>
 
                     </div>
@@ -209,18 +183,14 @@
                 </article>
 
             </div>
-
         </section>
 
     </main>
 
-
     <footer class="site-footer">
-
         <p>
             ♡ Designed and created by Kaitlyn McGary ♡
         </p>
-
     </footer>
 
 </body>
