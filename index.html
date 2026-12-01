@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,6 +19,9 @@
 
     <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- STEP 2A: JavaScript File -->
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -30,11 +34,31 @@
                 Kaitlyn McGary
             </a>
 
-            <nav aria-label="Main navigation">
+            <!-- STEP 2B: Hamburger Menu -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Toggle navigation menu"
+                aria-controls="site-nav"
+                aria-expanded="false"
+            >
+                ☰ Menu
+            </button>
+
+            <!-- Navigation -->
+            <nav
+                class="site-nav"
+                id="site-nav"
+                aria-label="Main navigation"
+            >
                 <ul class="nav-list">
 
                     <li>
-                        <a class="active" href="index.html" aria-current="page">
+                        <a
+                            class="active"
+                            href="index.html"
+                            aria-current="page"
+                        >
                             Home
                         </a>
                     </li>
@@ -111,7 +135,6 @@
 
                 </div>
 
-
                 <div class="princess-card">
 
                     <h3>
@@ -152,7 +175,6 @@
                     </h2>
 
                 </div>
-
 
                 <article id="featured-project" class="project-card">
 
