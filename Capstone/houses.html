@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover the Great Houses of Westeros, their sigils, ancestral castles, and family words.">
+
+    <title>Great Houses | The Seven Realms</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <a class="skip" href="#main">
+        Skip to main content
+    </a>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <div class="shell header-inner">
+
+            <a class="brand" href="index.html">
+                <span class="sigil" aria-hidden="true">♜</span>
+                <span>THE SEVEN REALMS</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="houses.html" aria-current="page">
+                            Great Houses
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About the Project</a>
+                    </li>
+
+                    <li>
+                        <a href="../index.html">
+                            Return to Portfolio
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="main" tabindex="-1">
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="shell section page-intro">
+
+            <p class="eyebrow">
+                THE MAESTER'S ARCHIVE
+            </p>
+
+            <h1>Great Houses of Westeros</h1>
+
+            <p class="lead">
+                Explore eight influential families whose
+                alliances, traditions, and rivalries have
+                shaped the history of the Seven Kingdoms.
+            </p>
+
+        </section>
+
+        <!-- INTERACTIVE HOUSE DIRECTORY -->
+        <section class="shell section archive"
+                 aria-label="House directory">
+
+            <!-- JAVASCRIPT FILTER -->
+            <div class="filter" id="filter-panel" hidden>
+
+                <h2>Filter by Location Group</h2>
+
+                <p>
+                    Select a region to discover the houses
+                    associated with that part of Westeros.
+                </p>
+
+                <div class="filter-buttons"
+                     role="group"
+                     aria-label="Location groups">
+
+                    <button
+                        type="button"
+                        data-filter="all"
+                        aria-pressed="true">
+                        All Houses
+                    </button>
+
+                    <button
+                        type="button"
+                        data-filter="north"
+                        aria-pressed="false">
+                        North &amp; Iron Islands
+                    </button>
+
+                    <button
+                        type="button"
+                        data-filter="crown"
+                        aria-pressed="false">
+                        Crownlands &amp; Vale
+                    </button>
+
+                    <button
+                        type="button"
+                        data-filter="south"
+                        aria-pressed="false">
+                        Southern Regions
+                    </button>
+
+                </div>
+
+                <p id="filter-status" role="status">
+                    Showing 8 of 8 houses.
+                </p>
+
+            </div>
+
+            <!-- HOUSE CARDS -->
+            <div class="house-grid">
+
+                <!-- HOUSE STARK -->
+                <article class="house-card"
+                         data-region="north">
+
+                    <span class="crest" aria-hidden="true">
+                        ❄
+                    </span>
+
+                    <p class="eyebrow">
+                        Winterfell · The North
+                    </p>
+
+                    <h2>House Stark</h2>
+
+                    <p class="motto">
+                        Winter Is Coming
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong> Grey direwolf
+                    </p>
+
+                    <p>
+                        The Starks are closely associated with
+                        honor, duty, and the protection of the
+                        North. Their ancestral home, Winterfell,
+                        stands at the center of northern politics.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Eddard Stark, Robb Stark, Sansa Stark,
+                        Arya Stark, and Bran Stark.
+                    </p>
+
+                </article>
+
+                <!-- HOUSE TARGARYEN -->
+                <article class="house-card"
+                         data-region="crown">
+
+                    <span class="crest" aria-hidden="true">
+                        ♨
+                    </span>
+
+                    <p class="eyebrow">
+                        Dragonstone · Crownlands
+                    </p>
+
+                    <h2>House Targaryen</h2>
+
+                    <p class="motto">
+                        Fire and Blood
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong>
+                        Three-headed red dragon
+                    </p>
+
+                    <p>
+                        Descended from the dragonlords of Valyria,
+                        the Targaryens once ruled the Seven Kingdoms.
+                        Their history is defined by dragons,
+                        succession disputes, and the pursuit
+                        of the Iron Throne.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Aegon the Conqueror, Rhaenyra Targaryen,
+                        Daemon Targaryen, and Daenerys Targaryen.
+                    </p>
+
+                </article>
+
+                <!-- HOUSE LANNISTER -->
+                <article class="house-card"
+                         data-region="south">
+
+                    <span class="crest" aria-hidden="true">
+                        ♛
+                    </span>
+
+                    <p class="eyebrow">
+                        Casterly Rock · Westerlands
+                    </p>
+
+                    <h2>House Lannister</h2>
+
+                    <p class="motto">
+                        Hear Me Roar!
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong> Golden lion
+                    </p>
+
+                    <p>
+                        The Lannisters command considerable wealth
+                        from the Westerlands. Their political
+                        influence illustrates the power of alliances,
+                        resources, and family ambition.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Tywin Lannister, Cersei Lannister,
+                        Jaime Lannister, and Tyrion Lannister.
+                    </p>
+
+                </article>
+
+                <!-- HOUSE BARATHEON -->
+                <article class="house-card"
+                         data-region="south">
+
+                    <span class="crest" aria-hidden="true">
+                        ♜
+                    </span>
+
+                    <p class="eyebrow">
+                        Storm's End · Stormlands
+                    </p>
+
+                    <h2>House Baratheon</h2>
+
+                    <p class="motto">
+                        Ours Is the Fury
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong>
+                        Crowned black stag
+                    </p>
+
+                    <p>
+                        The Baratheons are associated with strength,
+                        rebellion, and the storm-beaten lands
+                        of southeastern Westeros. Their seat
+                        is the formidable castle of Storm's End.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Robert Baratheon, Stannis Baratheon,
+                        and Renly Baratheon.
+                    </p>
+
+                </article>
+
+                <!-- HOUSE TYRELL -->
+                <article class="house-card"
+                         data-region="south">
+
+                    <span class="crest" aria-hidden="true">
+                        ✿
+                    </span>
+
+                    <p class="eyebrow">
+                        Highgarden · The Reach
+                    </p>
+
+                    <h2>House Tyrell</h2>
+
+                    <p class="motto">
+                        Growing Strong
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong> Golden rose
+                    </p>
+
+                    <p>
+                        The Tyrells draw influence from the
+                        fertile Reach, where agriculture,
+                        trade, and diplomacy provide the
+                        foundations of their power.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Olenna Tyrell, Margaery Tyrell,
+                        Mace Tyrell, and Loras Tyrell.
+                    </p>
+
+                </article>
+
+                <!-- HOUSE MARTELL -->
+                <article class="house-card"
+                         data-region="south">
+
+                    <span class="crest" aria-hidden="true">
+                        ☀
+                    </span>
+
+                    <p class="eyebrow">
+                        Sunspear · Dorne
+                    </p>
+
+                    <h2>House Martell</h2>
+
+                    <p class="motto">
+                        Unbowed, Unbent, Unbroken
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong>
+                        Red sun pierced by a golden spear
+                    </p>
+
+                    <p>
+                        The Martells rule from Sunspear in Dorne,
+                        a region with distinct customs and a
+                        long history of resistance to outside rule.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Oberyn Martell, Doran Martell,
+                        and Elia Martell.
+                    </p>
+
+                </article>
+
+                <!-- HOUSE GREYJOY -->
+                <article class="house-card"
+                         data-region="north">
+
+                    <span class="crest" aria-hidden="true">
+                        ≈
+                    </span>
+
+                    <p class="eyebrow">
+                        Pyke · Iron Islands
+                    </p>
+
+                    <h2>House Greyjoy</h2>
+
+                    <p class="motto">
+                        We Do Not Sow
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong> Golden kraken
+                    </p>
+
+                    <p>
+                        The Greyjoys rule the Iron Islands,
+                        where seafaring and the traditions
+                        of the ironborn shape their culture,
+                        military strength, and ambitions.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Balon Greyjoy, Theon Greyjoy,
+                        Yara Greyjoy, and Euron Greyjoy.
+                    </p>
+
+                </article>
+
+                <!-- HOUSE ARRYN -->
+                <article class="house-card"
+                         data-region="crown">
+
+                    <span class="crest" aria-hidden="true">
+                        ☾
+                    </span>
+
+                    <p class="eyebrow">
+                        The Eyrie · The Vale
+                    </p>
+
+                    <h2>House Arryn</h2>
+
+                    <p class="motto">
+                        As High as Honor
+                    </p>
+
+                    <p>
+                        <strong>Sigil:</strong>
+                        White falcon and crescent moon
+                    </p>
+
+                    <p>
+                        The Arryns are based in the mountainous
+                        Vale, where the Eyrie's isolated
+                        position makes it a remarkable
+                        defensive stronghold.
+                    </p>
+
+                    <p>
+                        <strong>Notable members:</strong>
+                        Jon Arryn and Robin Arryn.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="shell footer-inner">
+
+            <p>
+                THE SEVEN REALMS
+                <span aria-hidden="true">◆</span>
+                Web Development Capstone
+            </p>
+
+            <p>Designed and created by Kaitlyn McGary</p>
+
+            <p>
+                Unofficial educational fan project inspired by
+                Game of Thrones and A Song of Ice and Fire.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
