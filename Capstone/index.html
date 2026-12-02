@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
     <meta charset="UTF-8">
@@ -8,299 +8,368 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-          content="Explore the Great Houses of Westeros in this Game of Thrones-inspired capstone project.">
+    <title>Kaitlyn McGary | Home</title>
 
-    <title>Home | The Seven Realms</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
-    <script src="script.js" defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS File -->
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- JavaScript File -->
+    <script src="script.js"
+            defer></script>
 
 </head>
 
+
 <body>
 
-    <a class="skip" href="#main">
-        Skip to main content
-    </a>
 
-    <!-- HEADER AND NAVIGATION -->
+    <!-- =========================
+         HEADER
+    ========================== -->
+
     <header class="site-header">
 
-        <div class="shell header-inner">
+        <div class="header-container">
 
-            <a class="brand" href="index.html">
-                <span class="sigil" aria-hidden="true">♜</span>
-                <span>THE SEVEN REALMS</span>
+
+            <!-- LOGO / NAME -->
+            <a class="logo"
+               href="index.html">
+
+                Kaitlyn McGary
+
             </a>
 
-            <nav aria-label="Main navigation">
 
-                <ul>
+            <!-- MOBILE MENU BUTTON -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Toggle navigation menu"
+                aria-controls="site-nav"
+                aria-expanded="false"
+            >
+
+                ☰ Menu
+
+            </button>
+
+
+            <!-- NAVIGATION -->
+            <nav
+                class="site-nav"
+                id="site-nav"
+                aria-label="Main navigation"
+            >
+
+                <ul class="nav-list">
+
 
                     <li>
-                        <a href="index.html" aria-current="page">
+
+                        <a
+                            class="active"
+                            href="index.html"
+                            aria-current="page"
+                        >
+
                             Home
+
                         </a>
+
                     </li>
 
-                    <li>
-                        <a href="houses.html">
-                            Great Houses
-                        </a>
-                    </li>
 
                     <li>
+
+                        <a href="projects.html">
+
+                            Projects / Work
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
                         <a href="about.html">
-                            About the Project
+
+                            About / Contact
+
                         </a>
+
                     </li>
 
-                    <li>
-                        <a href="../index.html">
-                            Return to Portfolio
-                        </a>
-                    </li>
 
                 </ul>
 
             </nav>
 
+
         </div>
 
     </header>
 
-    <main id="main" tabindex="-1">
 
-        <!-- HERO SECTION -->
-        <section class="hero">
 
-            <div class="shell hero-grid">
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
 
-                <div>
+    <main>
+
+
+        <!-- =========================
+             HERO SECTION
+        ========================== -->
+
+        <section id="hero">
+
+            <div class="hero-content">
+
+
+                <p class="eyebrow">
+
+                    Welcome to my portfolio
+
+                </p>
+
+
+                <h1>
+
+                    Kaitlyn McGary
+
+                </h1>
+
+
+                <h2>
+
+                    Student • Creator • Future Educator
+
+                </h2>
+
+
+                <p>
+
+                    Welcome to my little corner of the internet.
+                    This portfolio is where I can share the projects,
+                    skills, and work I create while learning web
+                    development and technology.
+
+                </p>
+
+
+                <a
+                    class="button"
+                    href="projects.html"
+                >
+
+                    View My Work
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             INTRODUCTION
+        ========================== -->
+
+        <section class="section">
+
+
+            <div class="section-container">
+
+
+                <div class="section-heading">
+
 
                     <p class="eyebrow">
-                        A WEB DEVELOPMENT CAPSTONE
+
+                        A Little About Me
+
                     </p>
 
-                    <h1>
-                        Beyond the<br>
-                        <em>Iron Throne</em>
-                    </h1>
 
-                    <p class="lead">
-                        Enter the world of Westeros, where ancient
-                        houses, fierce loyalties and the struggle
-                        for power shape the Seven Kingdoms.
+                    <h2>
+
+                        Creating One Project at a Time
+
+                    </h2>
+
+
+                </div>
+
+
+
+                <div class="princess-card">
+
+
+                    <h3>
+
+                        Hello!
+
+                    </h3>
+
+
+                    <p>
+
+                        I am learning how to design and build websites
+                        using HTML and CSS. This portfolio will grow
+                        throughout my classes as I complete new projects
+                        and develop new technology skills.
+
                     </p>
 
-                    <p class="lead">
-                        Explore the realm through an accessible,
-                        responsive fan guide inspired by
-                        Game of Thrones.
+
+                    <a
+                        class="text-link"
+                        href="about.html"
+                    >
+
+                        Learn more about me →
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =========================
+             FEATURED PROJECT
+        ========================== -->
+
+        <section class="section pink-section">
+
+
+            <div class="section-container">
+
+
+                <div class="section-heading">
+
+
+                    <p class="eyebrow">
+
+                        Featured Work
+
                     </p>
 
-                    <div class="actions">
 
-                        <a class="button" href="houses.html">
-                            Explore the Great Houses
-                            <span aria-hidden="true">→</span>
-                        </a>
+                    <h2>
 
-                        <a class="button secondary"
-                           href="about.html">
-                            View Project Notes
-                        </a>
+                        My First Project
+
+                    </h2>
+
+
+                </div>
+
+
+
+                <article
+                    id="featured-project"
+                    class="project-card"
+                >
+
+
+                    <div class="project-number">
+
+                        01
 
                     </div>
 
-                </div>
 
-                <!-- ORIGINAL CASTLE ARTWORK -->
-                <div class="hero-art" aria-hidden="true">
+                    <div class="project-content">
 
-                    <svg viewBox="0 0 360 300"
-                         xmlns="http://www.w3.org/2000/svg">
 
-                        <circle
-                            cx="180"
-                            cy="116"
-                            r="89"
-                            fill="#25272a"
-                            stroke="#a78951"
-                            stroke-width="1"
-                        />
+                        <h3>
 
-                        <path
-                            d="M0 240 88 105 138 176
-                               211 66 360 245V300H0Z"
-                            fill="#32383f"
-                        />
+                            Class Website
 
-                        <path
-                            d="M0 264 75 202 127 239
-                               180 153 237 229 278 186
-                               360 258V300H0Z"
-                            fill="#22282d"
-                        />
+                        </h3>
 
-                        <path
-                            d="M95 270V155h23v13h20v-13h22v115
-                               m40 0V126h23v14h20v-14h22v144
-                               M150 270v-71h60v71
-                               M172 270v-32a8 8 0 0 1 16 0v32"
-                            fill="#121619"
-                            stroke="#a78951"
-                            stroke-width="2"
-                        />
 
-                        <path
-                            d="M180 35v68m-12-42h24"
-                            stroke="#e4c68a"
-                            stroke-width="2"
-                        />
+                        <p>
 
-                        <path
-                            d="M35 281h290"
-                            stroke="#a78951"
-                        />
+                            My first website project created for class.
+                            This project helped me practice HTML structure,
+                            headings, links, images, and other basic web
+                            development skills.
 
-                    </svg>
+                        </p>
 
-                    <p>THE REALM AWAITS</p>
 
-                </div>
+                        <a
+                            class="button"
+                            href="https://kmcgary-boop.github.io/class-website/"
+                            target="_blank"
+                            rel="noopener"
+                        >
 
-            </div>
+                            Visit Project
 
-        </section>
+                        </a>
 
-        <!-- FEATURED HOUSES -->
-        <section class="shell section">
 
-            <p class="eyebrow">THE GREAT GAME</p>
+                    </div>
 
-            <h2>Three Powers. One Realm.</h2>
-
-            <div class="feature-grid">
-
-                <!-- HOUSE STARK -->
-                <article class="panel">
-
-                    <span class="crest" aria-hidden="true">
-                        ❄
-                    </span>
-
-                    <h3>The North</h3>
-
-                    <p>
-                        Winterfell and the Starks represent
-                        loyalty, endurance, honor, and
-                        responsibility to the North.
-                    </p>
-
-                    <p class="motto">
-                        Winter Is Coming
-                    </p>
 
                 </article>
 
-                <!-- HOUSE TARGARYEN -->
-                <article class="panel">
-
-                    <span class="crest" aria-hidden="true">
-                        ♨
-                    </span>
-
-                    <h3>Fire and Blood</h3>
-
-                    <p>
-                        The Targaryen dynasty carries the legacy
-                        of ancient Valyria, dragons, and the
-                        dangerous question of succession.
-                    </p>
-
-                    <p class="motto">
-                        Fire and Blood
-                    </p>
-
-                </article>
-
-                <!-- HOUSE LANNISTER -->
-                <article class="panel">
-
-                    <span class="crest" aria-hidden="true">
-                        ♛
-                    </span>
-
-                    <h3>Gold and Ambition</h3>
-
-                    <p>
-                        The Lannisters demonstrate how wealth,
-                        political connections, and reputation
-                        can influence the fate of kingdoms.
-                    </p>
-
-                    <p class="motto">
-                        Hear Me Roar!
-                    </p>
-
-                </article>
 
             </div>
 
-        </section>
-
-        <!-- EXPLORE THE HOUSES -->
-        <section class="shell section">
-
-            <div class="callout">
-
-                <p class="eyebrow">
-                    THE MAESTER'S ARCHIVE
-                </p>
-
-                <h2>Every House Has a Story</h2>
-
-                <p>
-                    Discover eight major families, their
-                    ancestral seats, sigils, and house words.
-                    Use the interactive regional filter to
-                    explore the different lands of Westeros.
-                </p>
-
-                <a class="button" href="houses.html">
-                    Open the House Archive
-                </a>
-
-            </div>
 
         </section>
+
 
     </main>
 
-    <!-- FOOTER -->
-    <footer>
 
-        <div class="shell footer-inner">
 
-            <p>
-                THE SEVEN REALMS
-                <span aria-hidden="true">◆</span>
-                Web Development Capstone
-            </p>
+    <!-- =========================
+         FOOTER
+    ========================== -->
 
-            <p>Designed and created by Kaitlyn McGary</p>
+    <footer class="site-footer">
 
-            <p>
-                Unofficial educational fan project inspired by
-                Game of Thrones and A Song of Ice and Fire.
-            </p>
 
-        </div>
+        <p>
+
+            ♡ Designed and created by Kaitlyn McGary ♡
+
+        </p>
+
 
     </footer>
 
+
 </body>
+
 </html>
